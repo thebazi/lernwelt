@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-label="Silhouette von Landshut mit Burg Trausnitz und der Martinskirche">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#edf7fb"/>
+      <stop offset="1" stop-color="#fffaf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="270" fill="url(#sky)"/>
+  <circle cx="738" cy="58" r="30" fill="#f7d76c" opacity=".9"/>
+  <path d="M0 174c95-18 178-10 270 4 112 17 210 12 304-8 125-27 227-21 326 5v95H0Z" fill="#abc79a"/>
+
+  <!-- Burg Trausnitz auf dem Hügel -->
+  <path d="M0 174c120-32 223-36 324-20 92 15 181 13 267-7 103-24 205-20 309 7v116H0Z" fill="#91b183" opacity=".58"/>
+  <path d="M580 126h174v71H580z" fill="#212e3a"/>
+  <path d="M598 126h31v71h-31zm54-12h58v83h-58zm90 12h22v71h-22z" fill="#212e3a"/>
+  <path d="M616 114h65l-33-28z" fill="#212e3a"/>
+  <rect x="710" y="101" width="12" height="96" fill="#212e3a"/>
+  <path d="M716 83l10 18h-20z" fill="#212e3a"/>
+  <rect x="596" y="82" width="10" height="115" fill="#212e3a"/>
+  <path d="M601 61l8 21h-16z" fill="#212e3a"/>
+
+  <!-- Altstadt -->
+  <g fill="#25323d">
+    <rect x="54" y="150" width="58" height="55"/>
+    <rect x="118" y="137" width="54" height="68"/>
+    <rect x="178" y="154" width="70" height="51"/>
+    <rect x="254" y="132" width="48" height="73"/>
+    <rect x="308" y="150" width="55" height="55"/>
+    <rect x="369" y="137" width="82" height="68"/>
+    <rect x="457" y="155" width="58" height="50"/>
+    <rect x="521" y="145" width="51" height="60"/>
+    <rect x="786" y="148" width="64" height="57"/>
+  </g>
+  <g fill="#212e3a">
+    <path d="M52 150l31-25 31 25zm68-13l27-34 27 34zm58 17l35-27 35 27zm44-22l24-23 24 23zm54 18l28-23 28 23zm61-13l41-27 41 27zm88 18l29-25 29 25zm64-15l26-27 26 27zm265 8l32-24 32 24z"/>
+  </g>
+
+  <!-- Martinskirche -->
+  <rect x="278" y="112" width="30" height="93" fill="#25323d"/>
+  <path d="M293 60l14 52h-28z" fill="#25323d"/>
+  <rect x="286" y="48" width="14" height="74" fill="#25323d"/>
+  <path d="M293 30l8 18h-16z" fill="#25323d"/>
+  <rect x="287" y="169" width="12" height="36" fill="#7c8991"/>
+  <rect x="283" y="95" width="20" height="8" fill="#25323d"/>
+
+  <!-- Rathaus-Türme und Dächer -->
+  <g fill="#25323d">
+    <rect x="145" y="116" width="12" height="89"/>
+    <path d="M151 94l12 22h-24z"/>
+    <rect x="334" y="120" width="13" height="85"/>
+    <path d="M340 101l10 19h-20z"/>
+    <rect x="752" y="112" width="16" height="93"/>
+    <path d="M760 92l12 20h-24z"/>
+  </g>
+
+  <!-- Fenster -->
+  <g fill="#bacad0" opacity=".85">
+    <rect x="65" y="164" width="10" height="15"/><rect x="91" y="164" width="10" height="15"/>
+    <rect x="129" y="152" width="10" height="16"/><rect x="152" y="152" width="10" height="16"/>
+    <rect x="190" y="166" width="10" height="15"/><rect x="222" y="166" width="10" height="15"/>
+    <rect x="384" y="151" width="11" height="16"/><rect x="420" y="151" width="11" height="16"/>
+    <rect x="532" y="158" width="10" height="15"/><rect x="797" y="160" width="11" height="16"/>
+  </g>
+
+  <!-- Isar -->
+  <path d="M0 205c128-22 226-14 334 5 141 25 278 22 566-9v69H0Z" fill="#75aebc"/>
+  <path d="M0 215c128-18 226-11 334 7 141 24 278 19 566-8" fill="none" stroke="#a9d2d7" stroke-width="5" opacity=".7"/>
+  <path d="M54 205l40-1 24 66H72zm155-2 52 4 27 63h-56zm286 16 64 2 34 49h-75zm262-12 86-6 57 69H777z" fill="#f3f2e8" opacity=".22"/>
+</svg>

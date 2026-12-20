@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff7e9">
+  <title>Lernwelt</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="app-header" aria-label="Kopfzeile">
+    <button class="brand-button" id="home-button" type="button" aria-label="Zur Startseite">
+      <span class="brand-mark" aria-hidden="true">LW</span>
+      <span>Lernwelt</span>
+    </button>
+    <div class="header-actions">
+      <div class="currency" title="Gesammelte Sterne"><span aria-hidden="true">★</span><strong id="header-stars">0</strong></div>
+      <button class="profile-switcher" id="profile-switcher" type="button" aria-label="Profil wechseln"></button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <nav class="bottom-nav" aria-label="Hauptnavigation">
+    <button type="button" data-nav="home"><span aria-hidden="true">⌂</span><small>Start</small></button>
+    <button type="button" data-nav="subjects"><span aria-hidden="true">▦</span><small>Fächer</small></button>
+    <button type="button" data-nav="garden"><span aria-hidden="true">♧</span><small>Hasengarten</small></button>
+    <button type="button" data-nav="parents"><span aria-hidden="true">☼</span><small>Eltern</small></button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="storage-warning" class="storage-warning" hidden></div>
+  <div id="login-modal" class="login-modal" hidden></div>
+
+  <script src="data/familie.js"></script>
+  <script src="data/faecher.js"></script>
+  <script src="data/deutsch/kommasetzung.js"></script>
+  <script src="data/hsu/regierungsbezirke.js"></script>
+  <script src="modules/ui.js"></script>
+  <script src="modules/deutsch/kommasetzung.js"></script>
+  <script src="modules/hsu/regierungsbezirke.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

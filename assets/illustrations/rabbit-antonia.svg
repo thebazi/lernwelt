@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Lotti, das fröhliche Hasen-Maskottchen">
+  <defs><linearGradient id="fur" x2="0" y2="1"><stop stop-color="#fffef7"/><stop offset="1" stop-color="#e9f0df"/></linearGradient></defs>
+  <ellipse cx="110" cy="197" rx="72" ry="14" fill="#809b77" opacity=".18"/>
+  <path d="M70 83C45 45 51 13 69 10c20-3 29 40 27 70" fill="url(#fur)" stroke="#65785d" stroke-width="5"/>
+  <path d="M150 83c25-38 19-70 1-73-20-3-29 40-27 70" fill="url(#fur)" stroke="#65785d" stroke-width="5"/>
+  <path d="M78 74c-13 23-13 48 2 67" fill="none" stroke="#efb0a8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M142 74c13 23 13 48-2 67" fill="none" stroke="#efb0a8" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="110" cy="132" rx="72" ry="62" fill="url(#fur)" stroke="#65785d" stroke-width="5"/>
+  <ellipse cx="82" cy="124" rx="7" ry="9" fill="#465c45"/>
+  <ellipse cx="138" cy="124" rx="7" ry="9" fill="#465c45"/>
+  <circle cx="80" cy="121" r="2" fill="#fff"/>
+  <circle cx="136" cy="121" r="2" fill="#fff"/>
+  <path d="M101 144l9 7 9-7-9-5z" fill="#e6a49a"/>
+  <path d="M110 151c-1 14-24 14-27 3M110 151c1 14 24 14 27 3" fill="none" stroke="#65785d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="67" cy="145" r="10" fill="#efb0a8" opacity=".55"/>
+  <circle cx="153" cy="145" r="10" fill="#efb0a8" opacity=".55"/>
+  <path d="M54 165c-22 9-27 28-11 35 17 8 34-10 37-24M166 165c22 9 27 28 11 35-17 8-34-10-37-24" fill="url(#fur)" stroke="#65785d" stroke-width="5"/>
+</svg>

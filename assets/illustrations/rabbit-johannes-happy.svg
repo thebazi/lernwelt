@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Milo, das lachende Hasen-Maskottchen">
+  <defs>
+    <linearGradient id="furHappy" x2="0" y2="1">
+      <stop stop-color="#fffcef"/>
+      <stop offset="1" stop-color="#dedabf"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="110" cy="197" rx="72" ry="14" fill="#809b77" opacity=".18"/>
+  <path d="M70 84C49 54 53 18 70 15c18-3 28 31 26 66" fill="url(#furHappy)" stroke="#727056" stroke-width="5"/>
+  <path d="M150 84c21-30 17-66 0-69-18-3-28 31-26 66" fill="url(#furHappy)" stroke="#727056" stroke-width="5"/>
+  <ellipse cx="110" cy="132" rx="72" ry="62" fill="url(#furHappy)" stroke="#727056" stroke-width="5"/>
+  <path d="M70 119c7-9 17-9 24 0M126 119c7-9 17-9 24 0" fill="none" stroke="#4f4f3d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="82" cy="124" r="3" fill="#4f4f3d"/>
+  <circle cx="138" cy="124" r="3" fill="#4f4f3d"/>
+  <path d="M101 144l9 7 9-7-9-5z" fill="#9da89a"/>
+  <path d="M86 155c7 19 41 19 48 0-12 9-36 9-48 0z" fill="#fff" stroke="#727056" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M99 168c6-4 16-4 22 0" fill="none" stroke="#d78e88" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="67" cy="145" r="12" fill="#efb0a8" opacity=".58"/>
+  <circle cx="153" cy="145" r="12" fill="#efb0a8" opacity=".58"/>
+  <path d="M54 165c-22 9-27 28-11 35 17 8 34-10 37-24M166 165c22 9 27 28 11 35-17 8-34-10-37-24" fill="url(#furHappy)" stroke="#727056" stroke-width="5"/>
+  <path d="M52 49l-9-8M168 49l9-8M48 64l-12-2M172 64l12-2" fill="none" stroke="#e9bd63" stroke-width="5" stroke-linecap="round"/>
+</svg>
