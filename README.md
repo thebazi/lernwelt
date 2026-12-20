@@ -8,6 +8,10 @@ Eine vollständig lokale Lern-App für die Kinder Antonia (3. Klasse) und Johann
 2. Doppelklicke auf `lernwelt.html`.
 3. Die App läuft direkt im Browser und benötigt keinen Server.
 
+Nach Änderungen kann der Workspace-Skill **Veröffentlichung in GitHub Repository**
+aufgerufen werden. Er prüft den Git-Status, commitet und pusht nach
+`thebazi/lernwelt` und wartet auf den erfolgreichen GitHub-Pages-Build.
+
 ### Auf dem iPhone
 
 Ein Tippen auf den Ordner in der OneDrive-App startet keine Website. OneDrive ist
