@@ -184,6 +184,13 @@ button { cursor:pointer; }
 .lock-option > span:first-child { grid-row:1 / 3; font-size:24px; }
 .lock-option small { color:#718078; }
 .lock-option.locked { border-color:#d6a0a0; background:#fff2f0; }
+.reset-panel { margin-top:18px; background:white; border-radius:22px; box-shadow:var(--shadow); padding:20px; }
+.reset-panel h2 { margin-top:0; }
+.reset-panel > p { color:#758174; }
+.reset-profile { padding-top:10px; }
+.reset-options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.reset-option { min-height:68px; border:2px solid #e5eadf; border-radius:16px; background:#fff8ed; color:var(--ink); display:flex; align-items:center; gap:9px; text-align:left; padding:10px 12px; font-weight:800; }
+.reset-option span:first-child { width:38px; height:38px; display:grid; place-items:center; border-radius:12px; background:#fff0ce; font-size:24px; }
 .login-modal { position:fixed; inset:0; z-index:100; display:grid; place-items:center; padding:20px; background:rgba(48,64,82,.42); backdrop-filter:blur(5px); }
 .login-modal[hidden] { display:none; }
 .login-dialog { position:relative; width:min(420px,100%); border-radius:24px; background:white; box-shadow:0 20px 50px rgba(48,64,82,.24); padding:28px; text-align:center; }
@@ -203,6 +210,7 @@ button { cursor:pointer; }
   .garden-layout { grid-template-columns:1fr; }
   .stat-cards { grid-template-columns:repeat(2,1fr); }
   .bayern-layout { grid-template-columns:1fr; }
+  .reset-options { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
 @media (max-width:600px) {
   body { padding-bottom:78px; }
@@ -227,6 +235,7 @@ button { cursor:pointer; }
   .yard-rabbits img { width:130px; height:130px; }
   .stat-cards { grid-template-columns:1fr 1fr; }
   .lock-options { grid-template-columns:1fr; }
+  .reset-options { grid-template-columns:1fr; }
   .time-banner { align-items:flex-start; padding:16px; }
   .time-year { width:82px; height:82px; font-size:21px; }
   .laho-unit-grid,.fact-grid { grid-template-columns:1fr; }

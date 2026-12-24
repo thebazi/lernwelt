@@ -156,6 +156,16 @@
 
     recordResult(correct) {
       const state = this.app.profileState();
+      state.areaProgress = state.areaProgress || {};
+      state.areaProgress["hsu-laho"] = state.areaProgress["hsu-laho"] || { attempted:0, solved:0, firstTry:0, stars:0, carrots:0 };
+      const area = state.areaProgress["hsu-laho"];
+      area.attempted += 1;
+      if (correct) {
+        area.solved += 1;
+        area.firstTry += 1;
+        area.stars += 1;
+        area.carrots += 1;
+      }
       state.attempted = (state.attempted || 0) + 1;
       if (correct) {
         state.solved = (state.solved || 0) + 1;

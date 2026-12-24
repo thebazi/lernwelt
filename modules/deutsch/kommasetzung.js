@@ -244,6 +244,17 @@
 
     recordAnswer(task, correct, firstTry) {
       const state = this.app.profileState();
+      state.areaProgress = state.areaProgress || {};
+      state.areaProgress["deutsch-kommasetzung"] = state.areaProgress["deutsch-kommasetzung"] || { attempted:0, solved:0, firstTry:0, stars:0, carrots:0 };
+      const area = state.areaProgress["deutsch-kommasetzung"];
+      area.attempted += 1;
+      if (correct) {
+        area.solved += 1;
+        if (firstTry) area.firstTry += 1;
+        const gained = firstTry ? 2 : 1;
+        area.stars += gained;
+        area.carrots += gained;
+      }
       state.attempted = (state.attempted || 0) + 1;
       state.lastDate = new Date().toISOString().slice(0,10);
       if (correct) {

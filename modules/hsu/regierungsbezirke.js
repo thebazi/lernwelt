@@ -162,6 +162,16 @@
         if (button.dataset.answer === answer && !correct) button.classList.add("wrong");
       });
       const state = this.app.profileState();
+      state.areaProgress = state.areaProgress || {};
+      state.areaProgress["hsu-bayern"] = state.areaProgress["hsu-bayern"] || { attempted:0, solved:0, firstTry:0, stars:0, carrots:0 };
+      const area = state.areaProgress["hsu-bayern"];
+      area.attempted += 1;
+      if (correct) {
+        area.solved += 1;
+        area.firstTry += 1;
+        area.stars += 1;
+        area.carrots += 1;
+      }
       state.topicProgress = state.topicProgress || {};
       state.topicProgress["Bayernkarte"] = (state.topicProgress["Bayernkarte"] || 0) + (correct ? 1 : 0);
       state.attempted = (state.attempted || 0) + 1;

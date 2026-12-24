@@ -47,3 +47,4 @@ Diese App ist eine statische, offline nutzbare Lernwelt für Grundschulkinder in
 - Neue Funktionen in der README erklären.
 - Nach Inhaltsänderungen IDs, Anzahl je Schwierigkeitsstufe und technische Auswertung prüfen.
 - Profilwechsel, Rundenablauf, fehlerhafte und leere Kommasätze, Speicherlogik sowie Import/Export mit dem Browser testen.
+- Sperr- und Zurücksetzfunktionen je Profil und Bereich mit vorhandenen Fortschritten testen.

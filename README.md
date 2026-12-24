@@ -48,6 +48,7 @@ Internet, API-Schlüssel, externe Schriftarten oder Installationen sind nicht n�
 - Die Startseite zeigt eine eigene Silhouette von Landshut, Burg Trausnitz und Isar
 - Johannes und Antonia haben eigene Maskottchen mit fröhlichem Gesichtsausdruck und Reaktionen bei Antworten
 - Eltern können Lernbereiche je Kind im Elternbereich sperren oder wieder freigeben
+- Eltern können Lernfortschritte je Modul oder ganzes Fach je Kind zurücksetzen
 - Kinder melden sich mit ihrer persönlichen PIN an; der Elternbereich ist mit 2014 geschützt
 - Beim Start wird zuerst eine Auswahlseite mit Antonia, Johannes und den Eltern angezeigt
 - Platzhalterseiten für noch nicht gefüllte Fächer

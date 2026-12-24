@@ -28,7 +28,7 @@
     defaultProfileState() {
       return {
         attempted:0, solved:0, firstTry:0, stars:0, carrots:0,
-        awards:[], errors:[], topicProgress:{}, lockedAreas:[], lastDate:null
+        awards:[], errors:[], topicProgress:{}, areaProgress:{}, lockedAreas:[], lastDate:null
       };
     }
 
@@ -94,6 +94,84 @@
       }
       this.save();
       this.renderParents();
+    }
+
+    resetArea(profileId, areaId) {
+      const child = window.FAMILIE.kinder.find(item => item.id === profileId);
+      const areaNames = {
+        "deutsch": "das gesamte Fach Deutsch",
+        "deutsch-kommasetzung": "die Kommasetzung",
+        "hsu": "das gesamte Fach HSU",
+        "hsu-bayern": "die Bayernkarte",
+        "hsu-laho": "Die Landshuter Hochzeit 1475"
+      };
+      const areaName = areaNames[areaId] || "diesen Bereich";
+      if (!child || !window.confirm(`Soll ${areaName} für ${child.name} wirklich zurückgesetzt werden?`)) return;
+
+      const state = this.state.profiles[profileId];
+      state.topicProgress = state.topicProgress || {};
+      state.areaProgress = state.areaProgress || {};
+      state.awards = state.awards || [];
+      state.errors = state.errors || [];
+
+      const subtractArea = key => {
+        const area = state.areaProgress[key];
+        if (area) {
+          ["attempted","solved","firstTry","stars","carrots"].forEach(field => {
+            state[field] = Math.max(0, (state[field] || 0) - (area[field] || 0));
+          });
+        }
+        delete state.areaProgress[key];
+      };
+
+      const subtractLegacyProgress = (key, topicKeys) => {
+        if (state.areaProgress[key]) return;
+        const solved = topicKeys.reduce((sum, topic) => sum + (state.topicProgress[topic] || 0), 0);
+        if (!solved) return;
+        state.attempted = Math.max(0, (state.attempted || 0) - solved);
+        state.solved = Math.max(0, (state.solved || 0) - solved);
+        state.firstTry = Math.max(0, (state.firstTry || 0) - solved);
+      };
+
+      if (areaId === "deutsch" || areaId === "deutsch-kommasetzung") {
+        const legacyCategories = window.KOMMASETZUNG_DATA
+          ? Array.from(new Set(window.KOMMASETZUNG_DATA.tasks.map(task => task.category)))
+          : ["Aufzählung","Aufzählung und weil"];
+        subtractLegacyProgress("deutsch-kommasetzung", legacyCategories);
+        subtractArea("deutsch-kommasetzung");
+        const taskCategories = window.KOMMASETZUNG_DATA
+          ? Array.from(new Set(window.KOMMASETZUNG_DATA.tasks.map(task => task.category)))
+          : [];
+        taskCategories.forEach(category => delete state.topicProgress[category]);
+        if (!state.areaProgress["deutsch-kommasetzung"] && !taskCategories.length) {
+          delete state.topicProgress["Aufzählung"];
+          delete state.topicProgress["Aufzählung und weil"];
+        }
+        if (window.KOMMASETZUNG_DATA) {
+          const commaIds = new Set(window.KOMMASETZUNG_DATA.tasks.map(task => task.id));
+          state.errors = state.errors.filter(id => !commaIds.has(id));
+        }
+        ["Komma-Entdecker","Aufzählungs-Profi","Komma-Meister","30 Aufgaben geschafft","50 Aufgaben geschafft","100 Aufgaben geschafft","Hasen-Champion"]
+          .forEach(name => state.awards = state.awards.filter(award => award !== name));
+      }
+      if (areaId === "hsu" || areaId === "hsu-bayern") {
+        subtractLegacyProgress("hsu-bayern", ["Bayernkarte"]);
+        subtractArea("hsu-bayern");
+        delete state.topicProgress["Bayernkarte"];
+      }
+      if (areaId === "hsu" || areaId === "hsu-laho") {
+        subtractLegacyProgress("hsu-laho", ["Landshuter Hochzeit"]);
+        subtractArea("hsu-laho");
+        delete state.topicProgress["Landshuter Hochzeit"];
+        ["Echte Landshuter Hochzeitsexpertin","Echter Landshuter Hochzeitsexperte"]
+          .forEach(name => state.awards = state.awards.filter(award => award !== name));
+      }
+
+      state.lastDate = null;
+      this.save();
+      this.updateHeader();
+      this.renderParents();
+      UI.toast(`${areaName} wurde für ${child.name} zurückgesetzt.`);
     }
 
     shuffle(items) {
@@ -179,6 +257,7 @@
         if (action === "import") document.getElementById("import-file").click();
         if (action === "placeholder") this.renderPlaceholder(actionElement.dataset.subject);
         if (action === "toggle-lock") this.toggleLock(actionElement.dataset.profile, actionElement.dataset.area);
+        if (action === "reset-area") this.resetArea(actionElement.dataset.profile, actionElement.dataset.area);
         if (action === "login-parents") this.requestParentsLogin();
       });
       document.addEventListener("submit", event => {
@@ -415,6 +494,23 @@
                       <small>${locked ? "gesperrt" : "freigegeben"}</small>
                     </button>`;
                   }).join("")}
+                </div>
+              </div>`).join("")}
+          </section>
+          <section class="reset-panel">
+            <h2>Lernfortschritt zurücksetzen</h2>
+            <p>Nur die gewählten Bereiche werden zurückgesetzt. Gesperrte Bereiche und Fortschritte anderer Module bleiben erhalten.</p>
+            ${window.FAMILIE.kinder.map(child => `
+              <div class="reset-profile">
+                <h3>${child.name}</h3>
+                <div class="reset-options">
+                  ${[
+                    {id:"deutsch-kommasetzung",name:"Deutsch – Kommasetzung"},
+                    {id:"deutsch",name:"Ganzes Fach Deutsch"},
+                    {id:"hsu-bayern",name:"HSU – Bayernkarte"},
+                    {id:"hsu-laho",name:"HSU – Landshuter Hochzeit"},
+                    {id:"hsu",name:"Ganzes Fach HSU"}
+                  ].map(option => `<button type="button" class="reset-option" data-action="reset-area" data-profile="${child.id}" data-area="${option.id}"><span aria-hidden="true">↺</span><span>${option.name}</span></button>`).join("")}
                 </div>
               </div>`).join("")}
           </section>
