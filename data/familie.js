@@ -7,8 +7,8 @@ window.FAMILIE = Object.freeze({
     { id:"johannes", name:"Johannes", klasse:4, geburtsjahr:2015, farbe:"#f1a35b", avatar:"Johannes" }
   ],
   hasen: [
-    { id: "lotti", name: "Lotti", eigenschaft: "fröhlich" },
-    { id: "milo", name: "Milo", eigenschaft: "nachdenklich" }
+    { id: "lena", name: "Lena", eigenschaft: "fröhlich" },
+    { id: "sebastian", name: "Sebastian", eigenschaft: "nachdenklich" }
   ],
   landmarks: ["Isar", "Burg Trausnitz"]
 });

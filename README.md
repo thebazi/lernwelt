@@ -38,9 +38,12 @@ Internet, API-Schlüssel, externe Schriftarten oder Installationen sind nicht n�
 ## Funktionen
 
 - Getrennte Profile für Antonia und Johannes
+- Familienmitglieder: Papa Michael, Mama Marianne, Antonia, Johannes, Lena und Sebastian
 - Neun Fächer; Deutsch enthält das Lernmodul Kommasetzung
 - Religion wird als katholische Religion angezeigt
 - Heimat- und Sachunterricht enthält eine interaktive Bayernkarte mit allen sieben Regierungsbezirken und Hauptstädten
+- Heimat- und Sachunterricht enthält das Kapitel „Die Landshuter Hochzeit – 1475“ mit Zeitreise, fünf Lerneinheiten, 56 Aufgaben und einer Abschlussprüfung
+- Das Kapitel bietet 20 zufällige Prüfungsfragen; ab 90 Prozent gibt es eine personalisierte, druckbare Urkunde
 - Fächer ohne aktive Lerninhalte werden in der Übersicht blasser dargestellt
 - Die Startseite zeigt eine eigene Silhouette von Landshut, Burg Trausnitz und Isar
 - Johannes und Antonia haben eigene Maskottchen mit fröhlichem Gesichtsausdruck und Reaktionen bei Antworten
@@ -71,9 +74,15 @@ Lernwelt/
     faecher.js
     deutsch/
       kommasetzung.js
+    hsu/
+      regierungsbezirke.js
+      landshuter-hochzeit.js
   modules/
     deutsch/
       kommasetzung.js
+    hsu/
+      regierungsbezirke.js
+      landshuter-hochzeit.js
     ui.js
   README.md
   AGENTS.md

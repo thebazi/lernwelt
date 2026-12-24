@@ -32,13 +32,14 @@ Diese App ist eine statische, offline nutzbare Lernwelt für Grundschulkinder in
 - Fakultative Kommas vermeiden.
 - Aufgabendaten müssen eine eindeutige ID besitzen.
 - Kommaspositionen möglichst aus dem Lösungssatz ableiten.
+- Historische Fakten von erfundenen Rahmengeschichten klar trennen und Quellen nennen.
 
 ## Design
 
 - Pastell: Salbeigrün, Himmelblau, Sonnengelb und Orange.
 - Warmer heller Hintergrund, große gut lesbare Schrift und große Touch-Ziele.
 - Dezente Schatten, runde Formen und kurze freundliche Animationen.
-- Lotti und Milo als wiederkehrende Maskottchen verwenden.
+- Lena und Sebastian als wiederkehrende Hasennamen verwenden.
 - Keine Werbung, keine überladene Oberfläche.
 
 ## Dokumentation und Tests

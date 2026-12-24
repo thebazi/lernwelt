@@ -20,6 +20,10 @@
             <h1>Heimat- und Sachunterricht</h1><div></div>
           </div>
           <div class="learning-grid">
+            <button class="learning-card ${this.app.isLocked("hsu-laho") ? "disabled" : ""}" type="button" ${this.app.isLocked("hsu-laho") ? "disabled" : 'data-action="laho-overview"'}>
+              <h3>Die Landshuter Hochzeit – 1475</h3>
+              <p>Reise mit Antonia und Johannes ins Mittelalter.</p>
+            </button>
             <button class="learning-card ${bayernLocked ? "disabled" : ""}" type="button" ${bayernLocked ? 'disabled' : 'data-action="hsu-explore"'}>
               <h3>Die sieben Bezirke entdecken</h3>
               <p>Klicke auf die Bayernkarte und erfahre, wo sie liegen.</p>

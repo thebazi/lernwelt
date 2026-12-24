@@ -19,6 +19,7 @@
       this.state = this.loadState();
       this.commaModule = new window.KommasetzungModule(this);
       this.hsuModule = new window.RegierungsbezirkeModule(this);
+      this.lahoModule = new window.LandshuterHochzeitModule(this);
       this.bindEvents();
       this.updateHeader();
       this.renderHome();
@@ -144,6 +145,15 @@
         if (action === "hsu-map-region") this.hsuModule.showRegion(actionElement.dataset.region);
         if (action === "hsu-answer") this.hsuModule.answer(actionElement.dataset.answer);
         if (action === "hsu-next") this.hsuModule.next();
+        if (action === "laho-overview") this.lahoModule.renderOverview();
+        if (action === "laho-unit") this.lahoModule.renderUnit(Number(actionElement.dataset.unit));
+        if (action === "laho-exercise") this.lahoModule.startExercise();
+        if (action === "laho-answer") this.lahoModule.answer(actionElement.dataset.answer);
+        if (action === "laho-sort") this.lahoModule.selectSort(actionElement.dataset.answer);
+        if (action === "laho-sort-reset") this.lahoModule.resetSort();
+        if (action === "laho-next") this.lahoModule.next();
+        if (action === "laho-exam") this.lahoModule.startExam();
+        if (action === "laho-certificate") this.lahoModule.printCertificate();
         if (action === "comma-overview") this.commaModule.renderMenu();
         if (action === "comma-rules") this.commaModule.renderRules();
         if (action === "round-choice") this.commaModule.renderRoundChoice(actionElement.dataset.mode);
@@ -352,8 +362,8 @@
           <div class="section-head"><div></div><h1>Mein Hasengarten</h1><div></div></div>
           <div class="garden-layout">
             <div class="garden-yard"><div class="yard-rabbits">
-              <img src="assets/illustrations/rabbit-antonia.svg" alt="Lotti">
-              <img src="assets/illustrations/rabbit-johannes.svg" alt="Milo">
+              <img src="assets/illustrations/rabbit-antonia.svg" alt="Lena">
+              <img src="assets/illustrations/rabbit-johannes.svg" alt="Sebastian">
             </div></div>
             <aside class="garden-panel">
               <h2>Meine Belohnungen</h2>
@@ -374,7 +384,8 @@
         { id:"deutsch", name:"Ganzes Fach Deutsch" },
         { id:"deutsch-kommasetzung", name:"Deutsch – Kommasetzung" },
         { id:"hsu", name:"Ganzes Fach HSU" },
-        { id:"hsu-bayern", name:"HSU – Bayernkarte" }
+        { id:"hsu-bayern", name:"HSU – Bayernkarte" },
+        { id:"hsu-laho", name:"HSU – Die Landshuter Hochzeit 1475" }
       ];
       this.root.innerHTML = `
         <div class="container">
